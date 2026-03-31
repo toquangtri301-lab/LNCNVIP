@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Learning Chinese Pro</title>
+  <meta name="description" content="Learning Chinese Pro - web app học tiếng Trung theo HSK1 đến HSK6, tối ưu màn hình dọc iPhone." />
+  <meta name="theme-color" content="#eef7ff" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+  <meta name="apple-mobile-web-app-title" content="Learning Chinese Pro" />
+  <link rel="manifest" href="manifest.webmanifest" />
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png" />
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="phone">
+    <div class="statusbar">
+      <div id="statusTime">09:41</div>
+      <div class="status-right"><span>5G</span><span class="battery">100%</span></div>
+    </div>
+
+    <header class="topbar">
+      <button class="icon-btn" id="menuBtn" aria-label="Mở menu"><span class="menu-icon"></span></button>
+      <div class="title">Learning Chinese Pro</div>
+      <button class="icon-btn avatar-btn" id="avatarBtn" aria-label="Hồ sơ"><img src="app-icon.jpeg" alt="App icon"></button>
+    </header>
+
+    <div class="backdrop" id="backdrop"></div>
+
+    <aside class="sidebar" id="sidebar">
+      <div class="drawer-head">
+        <div class="brand-card" style="flex:1;">
+          <img src="app-icon.jpeg" alt="App icon">
+          <div>
+            <strong>Learning Chinese Pro</strong>
+            <span>HSK1–HSK6 · iPhone portrait UI</span>
+          </div>
+        </div>
+        <button class="drawer-close" id="closeSidebar" aria-label="Đóng">✕</button>
+      </div>
+
+      <nav class="nav-list">
+        <button class="nav-item active" data-nav="home"><span><span class="emoji">🏠</span> Home</span><span>›</span></button>
+        <button class="nav-item" data-nav="vocabulary"><span><span class="emoji">📚</span> Vocabulary</span><span>›</span></button>
+        <button class="nav-item" data-nav="reflex"><span><span class="emoji">⚡</span> Luyện phản xạ</span><span>›</span></button>
+        <button class="nav-item" data-nav="dialogue"><span><span class="emoji">💬</span> Bài hội thoại</span><span>›</span></button>
+        <button class="nav-item" data-nav="profile"><span><span class="emoji">👤</span> Profile</span><span>›</span></button>
+      </nav>
+
+      <div class="drawer-foot">
+        <p>Giao diện tối ưu cho iPhone màn hình dọc, học theo HSK 1–6, lưu tiến độ bằng localStorage và sẵn sàng chạy trên GitHub Pages.</p>
+      </div>
+    </aside>
+
+    <main id="pageRoot"></main>
+  </div>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
